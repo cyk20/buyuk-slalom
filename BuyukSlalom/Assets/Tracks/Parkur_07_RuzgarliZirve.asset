@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4fda4c48ba50c449b90bf688f6998cc, type: 3}
+  m_Name: Parkur_07_RuzgarliZirve
+  m_EditorClassIdentifier: Assembly-CSharp::BuyukSlalom.TrackLayout
+  trackName: "R\xFCzg\xE2rl\u0131 Zirve"
+  venue: "R\xFCzg\xE2rtepe"
+  scenerySeed: 707
+  snowGrip: 0.95
+  snowFriction: 1.08
+  night: 0
+  weatherBias: 2
+  forestDensity: 0.3
+  valleyWalls: 0.4
+  ridgeRoughness: 0.6
+  length: 970
+  finishZ: 950
+  trackWidth: 50
+  referenceTime: 47.4
+  referenceTimeRealistic: 54.8
+  easyTime: 0
+  profile:
+  - z: -100
+    pitchDeg: 3
+  - z: -10
+    pitchDeg: 4
+  - z: 0
+    pitchDeg: 10
+  - z: 40
+    pitchDeg: 20
+  - z: 200
+    pitchDeg: 23
+  - z: 240
+    pitchDeg: 15
+  - z: 400
+    pitchDeg: 14
+  - z: 440
+    pitchDeg: 21
+  - z: 600
+    pitchDeg: 20
+  - z: 640
+    pitchDeg: 13
+  - z: 940
+    pitchDeg: 12
+  - z: 970
+    pitchDeg: 6
+  - z: 1030
+    pitchDeg: 2
+  - z: 1270
+    pitchDeg: 1
+  gates:
+  - z: 45
+    innerX: 5.9
+    width: 7
+  - z: 72.8
+    innerX: -5.5
+    width: 7
+  - z: 101.8
+    innerX: 6
+    width: 7
+  - z: 130.5
+    innerX: -5.3
+    width: 7
+  - z: 157.6
+    innerX: 5.4
+    width: 7
+  - z: 186
+    innerX: -4.8
+    width: 7
+  - z: 214.1
+    innerX: 5.5
+    width: 7
+  - z: 242.2
+    innerX: -4.1
+    width: 7
+  - z: 273.7
+    innerX: 3.3
+    width: 7
+  - z: 307.6
+    innerX: -5.9
+    width: 7
+  - z: 343.1
+    innerX: 3.1
+    width: 7
+  - z: 377.1
+    innerX: -3
+    width: 7
+  - z: 411.8
+    innerX: 5.3
+    width: 7
+  - z: 447
+    innerX: -5
+    width: 7
+  - z: 474.2
+    innerX: 5.9
+    width: 7
+  - z: 500.5
+    innerX: -5.7
+    width: 7
+  - z: 528.7
+    innerX: 5.2
+    width: 7
+  - z: 557.5
+    innerX: -5.5
+    width: 7
+  - z: 583.8
+    innerX: 5.9
+    width: 7
+  - z: 612.3
+    innerX: -5.5
+    width: 7
+  - z: 640.4
+    innerX: 3.9
+    width: 7
+  - z: 671.8
+    innerX: -3.3
+    width: 7
+  - z: 706.8
+    innerX: 3.8
+    width: 7
+  - z: 740.2
+    innerX: -5.8
+    width: 7
+  - z: 777.8
+    innerX: 4
+    width: 7
+  - z: 810.4
+    innerX: -3.5
+    width: 7
+  - z: 843.1
+    innerX: 3.9
+    width: 7
+  - z: 874.8
+    innerX: -5.9
+    width: 7
+  - z: 910.7
+    innerX: 3.6
+    width: 7
+  splitGates: 070000000e00000015000000i

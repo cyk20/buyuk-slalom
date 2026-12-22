@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4fda4c48ba50c449b90bf688f6998cc, type: 3}
+  m_Name: Parkur_B2_KayinTepe
+  m_EditorClassIdentifier: Assembly-CSharp::BuyukSlalom.TrackLayout
+  trackName: "Kay\u0131n Tepe"
+  venue: "Kay\u0131nbelen"
+  scenerySeed: 922
+  snowGrip: 1
+  snowFriction: 1
+  night: 0
+  weatherBias: -1
+  forestDensity: 1.6
+  valleyWalls: 0.7
+  ridgeRoughness: 0.65
+  length: 680
+  finishZ: 660
+  trackWidth: 42
+  referenceTime: 37.5
+  referenceTimeRealistic: 36.8
+  easyTime: 0
+  profile:
+  - z: -100
+    pitchDeg: 3
+  - z: -10
+    pitchDeg: 4
+  - z: 0
+    pitchDeg: 10
+  - z: 40
+    pitchDeg: 12
+  - z: 160
+    pitchDeg: 15
+  - z: 220
+    pitchDeg: 11
+  - z: 380
+    pitchDeg: 16
+  - z: 460
+    pitchDeg: 12
+  - z: 650
+    pitchDeg: 12
+  - z: 680
+    pitchDeg: 6
+  - z: 740
+    pitchDeg: 2
+  - z: 980
+    pitchDeg: 1
+  gates:
+  - z: 45
+    innerX: 4.5
+    width: 7
+  - z: 75.1
+    innerX: -3.3
+    width: 7
+  - z: 102
+    innerX: 4.4
+    width: 7
+  - z: 132.8
+    innerX: -3.4
+    width: 7
+  - z: 161.8
+    innerX: 3.8
+    width: 7
+  - z: 188.8
+    innerX: -5.3
+    width: 7
+  - z: 220.3
+    innerX: 4.6
+    width: 7
+  - z: 247.9
+    innerX: -3.8
+    width: 7
+  - z: 276.4
+    innerX: 4.1
+    width: 7
+  - z: 302.5
+    innerX: -3.5
+    width: 7
+  - z: 333.2
+    innerX: 3.3
+    width: 7
+  - z: 361.3
+    innerX: -6.1
+    width: 7
+  - z: 392.2
+    innerX: 4.3
+    width: 7
+  - z: 421.7
+    innerX: -3.3
+    width: 7
+  - z: 451.1
+    innerX: 4.7
+    width: 7
+  - z: 478
+    innerX: -3.4
+    width: 7
+  - z: 507.4
+    innerX: 3.7
+    width: 7
+  - z: 534.9
+    innerX: -6.4
+    width: 7
+  - z: 568.7
+    innerX: 3.6
+    width: 7
+  - z: 595.1
+    innerX: -3.4
+    width: 7
+  - z: 622
+    innerX: 3.4
+    width: 7
+  splitGates: 050000000a0000000f000000i

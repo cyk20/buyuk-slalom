@@ -1,0 +1,2 @@
+Menüde ve bitiş alanının hoparlörlerinde çalacak şarkıları (mp3, ogg, wav) bu klasöre bırak.
+Klasör boşsa oyun müziksiz çalışır.

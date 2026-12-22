@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4fda4c48ba50c449b90bf688f6998cc, type: 3}
+  m_Name: Parkur_B1_Yayla
+  m_EditorClassIdentifier: Assembly-CSharp::BuyukSlalom.TrackLayout
+  trackName: Yayla Pisti
+  venue: "G\xF6kyayla"
+  scenerySeed: 911
+  snowGrip: 1
+  snowFriction: 1
+  night: 0
+  weatherBias: -1
+  forestDensity: 1.2
+  valleyWalls: 0.6
+  ridgeRoughness: 0.55
+  length: 640
+  finishZ: 620
+  trackWidth: 50
+  referenceTime: 36.1
+  referenceTimeRealistic: 34.6
+  easyTime: 0
+  profile:
+  - z: -100
+    pitchDeg: 3
+  - z: -10
+    pitchDeg: 4
+  - z: 0
+    pitchDeg: 10
+  - z: 40
+    pitchDeg: 11
+  - z: 200
+    pitchDeg: 13
+  - z: 400
+    pitchDeg: 14
+  - z: 610
+    pitchDeg: 12
+  - z: 640
+    pitchDeg: 6
+  - z: 700
+    pitchDeg: 2
+  - z: 940
+    pitchDeg: 1
+  gates:
+  - z: 45
+    innerX: 3.4
+    width: 7
+  - z: 73.6
+    innerX: -3.5
+    width: 7
+  - z: 103.5
+    innerX: 3.4
+    width: 7
+  - z: 130.8
+    innerX: -4
+    width: 7
+  - z: 158
+    innerX: 3.3
+    width: 7
+  - z: 187.5
+    innerX: -3.5
+    width: 7
+  - z: 216.1
+    innerX: 3.3
+    width: 7
+  - z: 245.5
+    innerX: -4
+    width: 7
+  - z: 275.1
+    innerX: 3.2
+    width: 7
+  - z: 303.3
+    innerX: -3.2
+    width: 7
+  - z: 332
+    innerX: 4.3
+    width: 7
+  - z: 359.5
+    innerX: -3.5
+    width: 7
+  - z: 389
+    innerX: 3.9
+    width: 7
+  - z: 416.1
+    innerX: -3.2
+    width: 7
+  - z: 443.4
+    innerX: 4
+    width: 7
+  - z: 471.5
+    innerX: -4.1
+    width: 7
+  - z: 499.7
+    innerX: 4.2
+    width: 7
+  - z: 527.5
+    innerX: -3.6
+    width: 7
+  - z: 556.7
+    innerX: 3.6
+    width: 7
+  - z: 584.9
+    innerX: -4.3
+    width: 7
+  splitGates: 050000000a0000000f000000i

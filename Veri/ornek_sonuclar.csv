@@ -1,0 +1,11 @@
+sezon;tarih;yer;sporcu_id;isim;ulke;dogum_yili;durum;mans1;mans2
+2015/16;2015-10-25;Örnek Pist 1;;Örnek Sporcu A;AUT;1989;OK;1:08,45;1:09,10
+2015/16;2015-10-25;Örnek Pist 1;;Örnek Sporcu B;NOR;1991;OK;1:08,90;1:09,02
+2015/16;2015-10-25;Örnek Pist 1;;Örnek Sporcu C;FRA;1993;DNF2;1:09,30;
+2015/16;2015-10-25;Örnek Pist 1;;Örnek Sporcu D;SUI;1996;DNQ;1:11,80;
+2015/16;2015-10-25;Örnek Pist 1;;Örnek Sporcu E;ITA;1988;DNF1;;
+2015/16;2015-12-06;Örnek Pist 2;;Örnek Sporcu A;AUT;1989;OK;1:10,12;1:11,40
+2015/16;2015-12-06;Örnek Pist 2;;Örnek Sporcu B;NOR;1991;DNF1;;
+2015/16;2015-12-06;Örnek Pist 2;;Örnek Sporcu C;FRA;1993;OK;1:10,55;1:11,05
+2015/16;2015-12-06;Örnek Pist 2;;Örnek Sporcu D;SUI;1996;OK;1:11,90;1:12,30
+2015/16;2015-12-06;Örnek Pist 2;;Örnek Sporcu E;ITA;1988;OK;1:10,98;1:11,77

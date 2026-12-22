@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4fda4c48ba50c449b90bf688f6998cc, type: 3}
+  m_Name: Parkur_B3_KuzeyYamaci
+  m_EditorClassIdentifier: Assembly-CSharp::BuyukSlalom.TrackLayout
+  trackName: "Kuzey Yamac\u0131"
+  venue: "Karl\u0131bay\u0131r"
+  scenerySeed: 933
+  snowGrip: 1.03
+  snowFriction: 0.95
+  night: 0
+  weatherBias: -1
+  forestDensity: 1
+  valleyWalls: 0.9
+  ridgeRoughness: 0.85
+  length: 720
+  finishZ: 700
+  trackWidth: 50
+  referenceTime: 37.3
+  referenceTimeRealistic: 37.9
+  easyTime: 0
+  profile:
+  - z: -100
+    pitchDeg: 3
+  - z: -10
+    pitchDeg: 4
+  - z: 0
+    pitchDeg: 10
+  - z: 40
+    pitchDeg: 13
+  - z: 220
+    pitchDeg: 15
+  - z: 260
+    pitchDeg: 19
+  - z: 400
+    pitchDeg: 19
+  - z: 440
+    pitchDeg: 13
+  - z: 690
+    pitchDeg: 12
+  - z: 720
+    pitchDeg: 6
+  - z: 780
+    pitchDeg: 2
+  - z: 1020
+    pitchDeg: 1
+  gates:
+  - z: 45
+    innerX: 3.9
+    width: 7
+  - z: 72.3
+    innerX: -4.6
+    width: 7
+  - z: 100.5
+    innerX: 3.7
+    width: 7
+  - z: 130
+    innerX: -4.3
+    width: 7
+  - z: 157.3
+    innerX: 4.2
+    width: 7
+  - z: 186
+    innerX: -4.7
+    width: 7
+  - z: 213.3
+    innerX: 4.3
+    width: 7
+  - z: 242.8
+    innerX: -3.5
+    width: 7
+  - z: 270.1
+    innerX: 4.9
+    width: 7
+  - z: 299.1
+    innerX: -3.7
+    width: 7
+  - z: 327.1
+    innerX: 3.7
+    width: 7
+  - z: 356.1
+    innerX: -4.5
+    width: 7
+  - z: 384.6
+    innerX: 4.7
+    width: 7
+  - z: 412.7
+    innerX: -4.8
+    width: 7
+  - z: 440.6
+    innerX: 3.8
+    width: 7
+  - z: 470.5
+    innerX: -4.2
+    width: 7
+  - z: 500.4
+    innerX: 4.5
+    width: 7
+  - z: 528.4
+    innerX: -3.6
+    width: 7
+  - z: 557.7
+    innerX: 3.5
+    width: 7
+  - z: 587
+    innerX: -3.8
+    width: 7
+  - z: 616.3
+    innerX: 4.8
+    width: 7
+  - z: 645
+    innerX: -3.9
+    width: 7
+  splitGates: 050000000b00000010000000i

@@ -1,0 +1,5 @@
+# Satır sonları olduğu gibi kalsın
+* -text
+*.cs diff=csharp
+*.png binary
+*.jpg binary

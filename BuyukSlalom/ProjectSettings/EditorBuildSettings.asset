@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/KariyerMenu.unity
+    guid: ad18a14a1327c2e468f66255e9722935
+  - enabled: 1
+    path: Assets/Scenes/TestTrack.unity
+    guid: 103e6dacf6bec8941867a53c2265e105
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_01_Acilis.unity
+    guid: 0c3ec88e08dfa6647a44546c39bcd6c2
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_02_BuzDuvari.unity
+    guid: ef4c64e5887e22045b4efbdcb568a2d7
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_03_OrmanKoridoru.unity
+    guid: 93ff232da0cdbe6418a74c44f1095a65
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_04_UzunDuzluk.unity
+    guid: d539536e26cf5dc4ba6bd22aa5d86623
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_05_KirikEgim.unity
+    guid: 5aa816c1680a4b64e8e1c204a8d8b015
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_06_GeceYarisi.unity
+    guid: 50c6028a4288879479d56ec58be87eeb
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_07_RuzgarliZirve.unity
+    guid: 0f85304c5dfe36544877d1987c921576
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_08_Final.unity
+    guid: b45bb70333b07b5488bd72ceb031d22c
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_B1_Yayla.unity
+    guid: a987a5ff710de4b46a14de4efbe25ffd
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_B2_KayinTepe.unity
+    guid: 84f5905e90311ca47adbc47ca6026a33
+  - enabled: 1
+    path: Assets/Scenes/Parkurlar/Parkur_B3_KuzeyYamaci.unity
+    guid: e4054141b2c6aa04393dfe6c3a2c003d
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

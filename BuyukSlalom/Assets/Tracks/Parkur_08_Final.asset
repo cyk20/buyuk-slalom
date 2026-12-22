@@ -1,0 +1,190 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4fda4c48ba50c449b90bf688f6998cc, type: 3}
+  m_Name: Parkur_08_Final
+  m_EditorClassIdentifier: Assembly-CSharp::BuyukSlalom.TrackLayout
+  trackName: Final Pisti
+  venue: "B\xFCy\xFCkzirve"
+  scenerySeed: 808
+  snowGrip: 1
+  snowFriction: 1
+  night: 0
+  weatherBias: -1
+  forestDensity: 1
+  valleyWalls: 1.25
+  ridgeRoughness: 1.15
+  length: 1270
+  finishZ: 1250
+  trackWidth: 50
+  referenceTime: 57.5
+  referenceTimeRealistic: 71.8
+  easyTime: 0
+  profile:
+  - z: -100
+    pitchDeg: 3
+  - z: -10
+    pitchDeg: 4
+  - z: 0
+    pitchDeg: 10
+  - z: 40
+    pitchDeg: 20
+  - z: 180
+    pitchDeg: 24
+  - z: 220
+    pitchDeg: 26
+  - z: 340
+    pitchDeg: 26
+  - z: 380
+    pitchDeg: 12
+  - z: 560
+    pitchDeg: 10
+  - z: 600
+    pitchDeg: 22
+  - z: 760
+    pitchDeg: 22
+  - z: 800
+    pitchDeg: 15
+  - z: 960
+    pitchDeg: 16
+  - z: 1000
+    pitchDeg: 21
+  - z: 1100
+    pitchDeg: 20
+  - z: 1140
+    pitchDeg: 14
+  - z: 1240
+    pitchDeg: 13
+  - z: 1270
+    pitchDeg: 6
+  - z: 1330
+    pitchDeg: 2
+  - z: 1570
+    pitchDeg: 1
+  gates:
+  - z: 45
+    innerX: 6
+    width: 7
+  - z: 73.3
+    innerX: -5.5
+    width: 7
+  - z: 101
+    innerX: 6.3
+    width: 7
+  - z: 128.9
+    innerX: -5.6
+    width: 7
+  - z: 157.1
+    innerX: 8.2
+    width: 7
+  - z: 189.5
+    innerX: -5.3
+    width: 7
+  - z: 216.9
+    innerX: 5.4
+    width: 7
+  - z: 244.4
+    innerX: -5.9
+    width: 7
+  - z: 273.3
+    innerX: 6.2
+    width: 7
+  - z: 301.4
+    innerX: -7.3
+    width: 7
+  - z: 333.2
+    innerX: 5.8
+    width: 7
+  - z: 361.1
+    innerX: -3.1
+    width: 7
+  - z: 398.2
+    innerX: 2.7
+    width: 7
+  - z: 432.7
+    innerX: -2.9
+    width: 7
+  - z: 467.6
+    innerX: 3.1
+    width: 7
+  - z: 505.4
+    innerX: -2.9
+    width: 7
+  - z: 541.9
+    innerX: 2.9
+    width: 7
+  - z: 576.7
+    innerX: -2.7
+    width: 7
+  - z: 613
+    innerX: 6.4
+    width: 7
+  - z: 639.7
+    innerX: -5.9
+    width: 7
+  - z: 667.5
+    innerX: 5.5
+    width: 7
+  - z: 693.9
+    innerX: -5.9
+    width: 7
+  - z: 720.3
+    innerX: 5.7
+    width: 7
+  - z: 746.9
+    innerX: -5.7
+    width: 7
+  - z: 774.6
+    innerX: 6.2
+    width: 7
+  - z: 802.3
+    innerX: -4.5
+    width: 7
+  - z: 832.8
+    innerX: 4.4
+    width: 7
+  - z: 863.5
+    innerX: -4.7
+    width: 7
+  - z: 893.5
+    innerX: 4.7
+    width: 7
+  - z: 924.5
+    innerX: -3.6
+    width: 7
+  - z: 956.8
+    innerX: 4.8
+    width: 7
+  - z: 986.3
+    innerX: -4.6
+    width: 7
+  - z: 1018.9
+    innerX: 4.7
+    width: 7
+  - z: 1047.4
+    innerX: -5.2
+    width: 7
+  - z: 1077.2
+    innerX: 7.7
+    width: 7
+  - z: 1108.2
+    innerX: -4.7
+    width: 7
+  - z: 1136.7
+    innerX: 4.8
+    width: 7
+  - z: 1164.1
+    innerX: -5
+    width: 7
+  - z: 1192.1
+    innerX: 7.8
+    width: 7
+  splitGates: 09000000130000001d000000i

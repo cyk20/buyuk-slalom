@@ -1,0 +1,34 @@
+# Unity'nin kendi ürettiği klasörler
+/BuyukSlalom/Library/
+/BuyukSlalom/Temp/
+/BuyukSlalom/Logs/
+/BuyukSlalom/Obj/
+/BuyukSlalom/Build/
+/BuyukSlalom/Builds/
+/BuyukSlalom/UserSettings/
+/BuyukSlalom/MemoryCaptures/
+/BuyukSlalom/*.csproj
+/BuyukSlalom/*.sln
+/BuyukSlalom/*.slnx
+/BuyukSlalom/.vs/
+/BuyukSlalom/.idea/
+
+# Test projelerinin derleme çıktısı
+bin/
+obj/
+
+# Parkur kurulumunun ürettiği dosyalar (~1,4 GB): "BuyukSlalom > Parkurlar: Tümünü Kur" yeniden üretir
+/BuyukSlalom/Assets/Generated/
+/BuyukSlalom/Assets/Generated.meta
+
+# Şarkılar başkalarına ait, depoya girmez
+/BuyukSlalom/Assets/Resources/MenuMuzik/*
+!/BuyukSlalom/Assets/Resources/MenuMuzik/BENIOKU.txt
+
+# Paketlenmiş oyun (~970 MB, şarkıları içerir)
+/Paket/
+
+# Bu bilgisayara özel
+/.claude/
+.DS_Store
+Thumbs.db

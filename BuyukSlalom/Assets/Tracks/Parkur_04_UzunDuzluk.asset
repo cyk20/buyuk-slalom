@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4fda4c48ba50c449b90bf688f6998cc, type: 3}
+  m_Name: Parkur_04_UzunDuzluk
+  m_EditorClassIdentifier: Assembly-CSharp::BuyukSlalom.TrackLayout
+  trackName: "Uzun D\xFCzl\xFCk"
+  venue: "Oval\u0131tepe"
+  scenerySeed: 404
+  snowGrip: 1
+  snowFriction: 1
+  night: 0
+  weatherBias: -1
+  forestDensity: 1
+  valleyWalls: 0.55
+  ridgeRoughness: 0.8
+  length: 1120
+  finishZ: 1100
+  trackWidth: 50
+  referenceTime: 55.2
+  referenceTimeRealistic: 58.1
+  easyTime: 0
+  profile:
+  - z: -100
+    pitchDeg: 3
+  - z: -10
+    pitchDeg: 4
+  - z: 0
+    pitchDeg: 10
+  - z: 40
+    pitchDeg: 18
+  - z: 200
+    pitchDeg: 20
+  - z: 240
+    pitchDeg: 9
+  - z: 640
+    pitchDeg: 8
+  - z: 680
+    pitchDeg: 16
+  - z: 860
+    pitchDeg: 19
+  - z: 900
+    pitchDeg: 12
+  - z: 1090
+    pitchDeg: 11
+  - z: 1120
+    pitchDeg: 6
+  - z: 1180
+    pitchDeg: 2
+  - z: 1420
+    pitchDeg: 1
+  gates:
+  - z: 45
+    innerX: 5.4
+    width: 7
+  - z: 74.5
+    innerX: -5.2
+    width: 7
+  - z: 104.4
+    innerX: 4.6
+    width: 7
+  - z: 132.4
+    innerX: -5.3
+    width: 7
+  - z: 161.4
+    innerX: 5
+    width: 7
+  - z: 190.4
+    innerX: -5.4
+    width: 7
+  - z: 220
+    innerX: 5.6
+    width: 7
+  - z: 248.8
+    innerX: -2.8
+    width: 7
+  - z: 286.8
+    innerX: 2.5
+    width: 7
+  - z: 323.9
+    innerX: -2.9
+    width: 7
+  - z: 361.3
+    innerX: 2.7
+    width: 7
+  - z: 399.9
+    innerX: -2.5
+    width: 7
+  - z: 437.5
+    innerX: 2.2
+    width: 7
+  - z: 476.8
+    innerX: -2.8
+    width: 7
+  - z: 516.6
+    innerX: 2.8
+    width: 7
+  - z: 554.7
+    innerX: -2.5
+    width: 7
+  - z: 590.8
+    innerX: 3
+    width: 7
+  - z: 627.2
+    innerX: -2.2
+    width: 7
+  - z: 665.9
+    innerX: 5.4
+    width: 7
+  - z: 693.6
+    innerX: -5.9
+    width: 7
+  - z: 722.5
+    innerX: 5.1
+    width: 7
+  - z: 751.4
+    innerX: -5.2
+    width: 7
+  - z: 778.9
+    innerX: 4.9
+    width: 7
+  - z: 807
+    innerX: -5.2
+    width: 7
+  - z: 834.3
+    innerX: 5.3
+    width: 7
+  - z: 861.3
+    innerX: -5.4
+    width: 7
+  - z: 889.4
+    innerX: 5.5
+    width: 7
+  - z: 917.3
+    innerX: -2.8
+    width: 7
+  - z: 950.6
+    innerX: 3
+    width: 7
+  - z: 983.9
+    innerX: -3.5
+    width: 7
+  - z: 1017.7
+    innerX: 3
+    width: 7
+  - z: 1052.7
+    innerX: -3.5
+    width: 7
+  splitGates: 080000001000000018000000i

@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4fda4c48ba50c449b90bf688f6998cc, type: 3}
+  m_Name: Parkur_01_Acilis
+  m_EditorClassIdentifier: Assembly-CSharp::BuyukSlalom.TrackLayout
+  trackName: "A\xE7\u0131l\u0131\u015F Pisti"
+  venue: "Akyama\xE7"
+  scenerySeed: 101
+  snowGrip: 1
+  snowFriction: 1
+  night: 0
+  weatherBias: -1
+  forestDensity: 1
+  valleyWalls: 1
+  ridgeRoughness: 1
+  length: 840
+  finishZ: 820
+  trackWidth: 50
+  referenceTime: 41.1
+  referenceTimeRealistic: 43.6
+  easyTime: 0
+  profile:
+  - z: -100
+    pitchDeg: 3
+  - z: -10
+    pitchDeg: 4
+  - z: 0
+    pitchDeg: 10
+  - z: 40
+    pitchDeg: 15
+  - z: 200
+    pitchDeg: 17
+  - z: 250
+    pitchDeg: 15
+  - z: 420
+    pitchDeg: 16
+  - z: 470
+    pitchDeg: 19
+  - z: 640
+    pitchDeg: 18
+  - z: 690
+    pitchDeg: 14
+  - z: 810
+    pitchDeg: 13
+  - z: 840
+    pitchDeg: 6
+  - z: 900
+    pitchDeg: 2
+  - z: 1140
+    pitchDeg: 1
+  gates:
+  - z: 45
+    innerX: 4.3
+    width: 7
+  - z: 73.5
+    innerX: -4.3
+    width: 7
+  - z: 103
+    innerX: 4.1
+    width: 7
+  - z: 131.6
+    innerX: -4.5
+    width: 7
+  - z: 161.1
+    innerX: 4.2
+    width: 7
+  - z: 189.9
+    innerX: -4.2
+    width: 7
+  - z: 218.5
+    innerX: 4.1
+    width: 7
+  - z: 247.2
+    innerX: -4.4
+    width: 7
+  - z: 276.6
+    innerX: 4.3
+    width: 7
+  - z: 305.9
+    innerX: -4.6
+    width: 7
+  - z: 335
+    innerX: 4.2
+    width: 7
+  - z: 364
+    innerX: -4.5
+    width: 7
+  - z: 393.4
+    innerX: 4.5
+    width: 7
+  - z: 422.5
+    innerX: -4.2
+    width: 7
+  - z: 451.5
+    innerX: 4.4
+    width: 7
+  - z: 480.9
+    innerX: -4.1
+    width: 7
+  - z: 509.8
+    innerX: 4.4
+    width: 7
+  - z: 538.5
+    innerX: -4.3
+    width: 7
+  - z: 567.3
+    innerX: 4.1
+    width: 7
+  - z: 596.6
+    innerX: -4.1
+    width: 7
+  - z: 625.4
+    innerX: 4.6
+    width: 7
+  - z: 654.6
+    innerX: -4.2
+    width: 7
+  - z: 683.6
+    innerX: 4.4
+    width: 7
+  - z: 712.6
+    innerX: -4
+    width: 7
+  - z: 741.8
+    innerX: 4.1
+    width: 7
+  - z: 770.9
+    innerX: -4.4
+    width: 7
+  splitGates: 060000000d00000013000000i

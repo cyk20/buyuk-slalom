@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4fda4c48ba50c449b90bf688f6998cc, type: 3}
+  m_Name: Parkur_06_GeceYarisi
+  m_EditorClassIdentifier: Assembly-CSharp::BuyukSlalom.TrackLayout
+  trackName: "Gece Yar\u0131\u015F\u0131"
+  venue: "Ay\u0131\u015F\u0131\u011F\u0131"
+  scenerySeed: 606
+  snowGrip: 1.06
+  snowFriction: 0.9
+  night: 1
+  weatherBias: -1
+  forestDensity: 1
+  valleyWalls: 1
+  ridgeRoughness: 1
+  length: 840
+  finishZ: 820
+  trackWidth: 50
+  referenceTime: 41.8
+  referenceTimeRealistic: 52
+  easyTime: 0
+  profile:
+  - z: -100
+    pitchDeg: 3
+  - z: -10
+    pitchDeg: 4
+  - z: 0
+    pitchDeg: 10
+  - z: 40
+    pitchDeg: 16
+  - z: 220
+    pitchDeg: 19
+  - z: 420
+    pitchDeg: 21
+  - z: 600
+    pitchDeg: 18
+  - z: 800
+    pitchDeg: 15
+  - z: 840
+    pitchDeg: 6
+  - z: 900
+    pitchDeg: 2
+  - z: 1140
+    pitchDeg: 1
+  gates:
+  - z: 45
+    innerX: 4.8
+    width: 7
+  - z: 70.4
+    innerX: -5.5
+    width: 7
+  - z: 96.7
+    innerX: 4.6
+    width: 7
+  - z: 122.1
+    innerX: -5.1
+    width: 7
+  - z: 148.2
+    innerX: 4.7
+    width: 7
+  - z: 174.5
+    innerX: -5.5
+    width: 7
+  - z: 201.4
+    innerX: 4.6
+    width: 7
+  - z: 228.1
+    innerX: -4.8
+    width: 7
+  - z: 253.6
+    innerX: 5.2
+    width: 7
+  - z: 280.4
+    innerX: -5.1
+    width: 7
+  - z: 307.1
+    innerX: 5.2
+    width: 7
+  - z: 332.2
+    innerX: -4.7
+    width: 7
+  - z: 357.4
+    innerX: 4.8
+    width: 7
+  - z: 384.3
+    innerX: -5.3
+    width: 7
+  - z: 410.5
+    innerX: 5.4
+    width: 7
+  - z: 436
+    innerX: -5.2
+    width: 7
+  - z: 462.6
+    innerX: 5.4
+    width: 7
+  - z: 488.9
+    innerX: -5.3
+    width: 7
+  - z: 515.2
+    innerX: 5.3
+    width: 7
+  - z: 540.9
+    innerX: -5.2
+    width: 7
+  - z: 566.8
+    innerX: 4.8
+    width: 7
+  - z: 591.9
+    innerX: -5.5
+    width: 7
+  - z: 618.4
+    innerX: 5.3
+    width: 7
+  - z: 645.2
+    innerX: -5.4
+    width: 7
+  - z: 671.2
+    innerX: 5.2
+    width: 7
+  - z: 698.1
+    innerX: -4.7
+    width: 7
+  - z: 724
+    innerX: 5.2
+    width: 7
+  - z: 750.9
+    innerX: -5
+    width: 7
+  - z: 776.2
+    innerX: 4.6
+    width: 7
+  splitGates: 070000000e00000015000000i
