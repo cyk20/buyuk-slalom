@@ -24,7 +24,7 @@ Unity ile yapılan, basit 3D (low-poly) görünümlü, tek oyunculu bir **büyü
 
 ## 2. Lisans ve kapsam notu
 
-- Oyun **sadece kişisel kullanım** içindir: paylaşılmayacak, yayınlanmayacak. Gerçek sporcu isimleri bu yüzden kullanılıyor. Oyun ileride paylaşılmak istenirse kadro kurgusal isimlerle değiştirilmelidir. Kadronun ayrı bir veri dosyasında durmasının bir sebebi de bu.
+- 1.0.0 sürümünde gerçek sporcu adı ya da sonucu **yok**: alt lig sporcuları üretilmiş adlarla, Dünya Kupası rakipleri numarayla yarışır. Gerçek kadro yalnız tasarım ve içe aktarma aracı olarak duruyor. Biri kendi verisini eklerse bu kişisel kullanım içindir, depoya ve paylaşılan paketlere girmez.
 - FIFA 13, NBA 2K13 veya başka bir ticari oyunun dosyaları (model, doku, ses, müzik, logo) **kullanılmaz**. Tüm görseller ve sesler özgün ya da ücretsiz lisanslı (CC0 vb.) kaynaklardan gelir.
 - FIS, gerçek kayak merkezi ve sponsor marka logoları kullanılmaz. Pist ve sponsor adları kurgusaldır.
 

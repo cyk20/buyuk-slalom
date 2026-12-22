@@ -268,7 +268,7 @@ Bitişe yaklaşırken çalan, kodla üretilmiş inek çanları kalktı. Yerine `
 - Paket, editörle aynı kayıt klasörünü kullanır: kariyer ve hayaletler kaldığı yerden sürer. Bu yüzden şirket ve ürün adı değiştirilmemeli.
 - Pakette kare hızı ekranın yenileme hızına bağlı, iniş sırasında fare imleci gizli, oyunun kendi simgesi var, Unity açılış ekranı kapalı.
 - Doğrulama: aynı koddan kurulan deneme paketinde 13 sahnenin hepsi hatasız açıldı, bitişte 143–144 kare/s (ekranın sınırı), her parkurda müzik duyuldu; kariyer kaydının kopyası sorunsuz yüklendi. 210 çekirdek testi geçiyor.
-- Paket gerçek sporcu adları ve başkalarına ait şarkılar içerdiği için yalnız kişisel kullanım içindir, paylaşılmamalı.
+- Pakette gerçek sporcu adı yok (kadro verisi hiç eklenmedi), başkalarına ait şarkılar var. Kullanıcı paketi arkadaşlarıyla oynamaları için olduğu gibi paylaşacak.
 
 ## Kullanıcının yapması gerekenler (sırayla)
 

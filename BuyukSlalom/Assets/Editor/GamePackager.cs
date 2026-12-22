@@ -106,7 +106,8 @@ namespace BuyukSlalom.EditorTools
         {
             var t = new StringBuilder();
             t.AppendLine($"Büyük Slalom {Version}").AppendLine();
-            t.AppendLine("BuyukSlalom.exe dosyasını çalıştır. Klasörü taşıyabilirsin, ama dosyaları birbirinden ayırma.").AppendLine();
+            t.AppendLine("Önce zip dosyasını bir klasöre çıkar, sonra BuyukSlalom.exe dosyasını çalıştır. Dosyaları birbirinden ayırma.");
+            t.AppendLine("Windows \"bilgisayarınızı korudu\" derse: Ek bilgi, sonra Yine de çalıştır. Oyun imzalı olmadığı için çıkar.").AppendLine();
             t.AppendLine("Sol ve sağ ok ya da A, D : dönüş (basılı tuttukça sertleşir)");
             t.AppendLine("Yukarı ok                : tuck");
             t.AppendLine("Aşağı ok                 : fren");
@@ -120,8 +121,7 @@ namespace BuyukSlalom.EditorTools
             t.AppendLine("Z, F, L                  : zorluk, fizik, hava (hızlı yarışta, starttan önce)");
             t.AppendLine("R                        : baştan başla (hızlı yarışta)");
             t.AppendLine("ESC                      : menüye dön (start ekranında ya da sonuç tablosunda)").AppendLine();
-            t.AppendLine("Kariyer kaydı: %USERPROFILE%\\AppData\\LocalLow\\DefaultCompany\\BuyukSlalom\\kariyer.json").AppendLine();
-            t.AppendLine("Kişisel kullanım içindir: gerçek sporcu adları ve başkalarına ait şarkılar içerir, paylaşılmamalı.");
+            t.AppendLine("Kariyer kaydı: %USERPROFILE%\\AppData\\LocalLow\\DefaultCompany\\BuyukSlalom\\kariyer.json");
             File.WriteAllText(Path.Combine(dir, "OKU.txt"), t.ToString(), new UTF8Encoding(true));
         }
     }

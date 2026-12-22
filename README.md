@@ -34,4 +34,4 @@ Unity olmadan çalışan sürüm için **BuyukSlalom → Oyunu Paketle (Windows)
 
 ## Not
 
-Kişisel kullanım için yapıldı. Dünya Kupası kadrosunda gerçek sporcu adları var; parkur, merkez ve sponsor adları kurgusal. Şarkılar depoda yok.
+Kişisel kullanım için yapıldı. Sporcu, parkur, merkez ve sponsor adları kurgusal. Gerçek sonuçlardan kadro yükleme altyapısı var ama veri eklenmedi (`Veri/BENIOKU.md`). Şarkılar depoda yok.
